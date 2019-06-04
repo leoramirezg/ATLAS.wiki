@@ -1,13 +1,7 @@
-## REGION PARAMETERS
-  region_origin_latitude_deg  = 
-  region_origin_longitude_deg = 
-  region_depth_m              = 
-  region_length_east_m        = 
-  region_length_north_m       = 
-  region_depth_deep_m         = 
-  region_surface_corners =
+REGION PARAMETERS
+  
  
-## SIMULATION PARAMETERS 
+SIMULATION PARAMETERS 
 
   simulation_wave_max_freq_hz    =
   simulation_node_per_wavelength =
@@ -16,10 +10,10 @@
   simulation_end_time_sec        =
   simulation_delta_time_sec      =
  
-## Database parameters
+Database parameters
   database_path=
 
-## Output Matrix Information
+Output Matrix Information
   output_matrices_coords_inputdirectory= 
   output_matrices_directory            = 
   output_matrices_number               = 
