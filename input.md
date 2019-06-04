@@ -1,25 +1,20 @@
-Input
- REGION PARAMETERS
-  region_origin_latitude_deg  =  -7000e3
-  region_origin_longitude_deg =  -7000e3
-  region_depth_m              = 0
-  region_length_east_m        = 14000e3
-  region_length_north_m       = 14000e3
-  region_depth_deep_m         = 14000e3
+REGION PARAMETERS
+  region_origin_latitude_deg  = 
+  region_origin_longitude_deg = 
+  region_depth_m              = 
+  region_length_east_m        = 
+  region_length_north_m       = 
+  region_depth_deep_m         = 
   region_surface_corners =
- -7000e3 -7000e3
- -7000e3  7000e3
-  7000e3  7000e3
-  7000e3 -7000e3
  
- # SIMULATION PARAMETERS 
+SIMULATION PARAMETERS 
 
-  simulation_wave_max_freq_hz    = 0.0025
-  simulation_node_per_wavelength = 5 
-  simulation_shear_velocity_min  = .01
-  simulation_start_time_sec      = 0 
-  simulation_end_time_sec        = 30000
-  simulation_delta_time_sec      = 1
+  simulation_wave_max_freq_hz    =
+  simulation_node_per_wavelength =
+  simulation_shear_velocity_min  =
+  simulation_start_time_sec      =
+  simulation_end_time_sec        =
+  simulation_delta_time_sec      =
  
   #############################################################################
   #                                                                           #
