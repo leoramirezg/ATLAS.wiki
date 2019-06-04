@@ -1,6 +1,15 @@
 REGION PARAMETERS
-  
+
+  region_origin_latitude_deg  =  -7000e3
+  region_origin_longitude_deg =  -7000e3
+  region_depth_m              = 0
+  region_length_east_m        = 14000e3
+  region_length_north_m       = 14000e3
+  region_depth_deep_m         = 14000e3
+  region_surface_corners =
+ -7000e3 -7000e3
  
+
 SIMULATION PARAMETERS 
 
   simulation_wave_max_freq_hz    =
@@ -14,6 +23,19 @@ Database parameters
   database_path=
 
 Output Matrix Information
+
+
+  region_origin_latitude_deg  =  -7000e3
+  region_origin_longitude_deg =  -7000e3
+  region_depth_m              = 0
+  region_length_east_m        = 14000e3
+  region_length_north_m       = 14000e3
+  region_depth_deep_m         = 14000e3
+  region_surface_corners =
+ -7000e3 -7000e3
+ 
+
+
   output_matrices_coords_inputdirectory= 
   output_matrices_directory            = 
   output_matrices_number               = 
