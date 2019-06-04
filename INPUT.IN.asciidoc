@@ -5,7 +5,7 @@
   region_length_east_m        =
   region_length_north_m       =
   region_depth_deep_m         =
-  region_surface_corners =
+  region_surface_corners      =
  
 ## SIMULATION PARAMETERS 
 
@@ -33,7 +33,7 @@
   source_type_of_source =
   source_number_of_point_sources =
 
-## SOURCE FILTER RELATED (ONLY BUTTERWORTH )
+## SOURCE & FILTER RELATED
  
   source_directory        =
   source_directory_output =
